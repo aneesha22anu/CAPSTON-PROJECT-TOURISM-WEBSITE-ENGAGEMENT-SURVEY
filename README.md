@@ -90,8 +90,5 @@ This project provides insights into tourism customer preferences, website engage
 
 The analysis depends on the available survey data. Missing values, inconsistent categories and limited customer information may affect the findings. The results also identify associations rather than proving cause-and-effect relationships.
 
-## 10. Author
-
-Tourism Webpage Survey Analysis Project
 
 **Tools:** Python | Pandas | NumPy | Matplotlib | Seaborn | Plotly
